@@ -1,0 +1,12 @@
+{
+  "name": "release-checklist-stress-test",
+  "version": "1.0.0",
+  "description": "Autocannon load and stress testing suite for the Release Checklist Tool API",
+  "scripts": {
+    "test:baseline": "node baseline-test.js",
+    "test:optimized": "node optimized-test.js"
+  },
+  "dependencies": {
+    "autocannon": "^8.0.0"
+  }
+}
